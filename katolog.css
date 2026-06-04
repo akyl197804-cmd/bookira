@@ -1,0 +1,105 @@
+body{
+font-family: Arial, sans-serif;
+background: #f8f4eb;
+}
+.con{
+width: 100%;
+margin: 0 auto;
+}
+header{
+background: #0d3b66;
+padding: 20px 0;
+}
+header .con{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+header h1{
+color: white;
+}
+nav{
+display: flex;
+gap: 20px;
+}
+nav a{
+color: white;
+text-decoration: none;
+}
+nav a:hover{
+color: #109304;
+}
+.banner{
+background-color: #5b7e9f;
+text-align: center;
+color: white;
+padding: 120px 0;
+}
+.banner h2{
+font-size: 50px;
+margin-bottom: 15px;
+}
+.banner p{
+font-size: 20px;
+margin-bottom: 25px;
+}
+.banner button{
+padding: 15px 30px;
+border: none;
+border-radius: 10px;
+background: #18193f;
+color: white;
+cursor: pointer;
+}
+.books{
+padding: 60px 0;
+}
+.books h2{
+text-align: center;
+margin-bottom: 30px;
+color: #0d3b66;
+}
+.cards{
+ display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 100px;
+}
+.card{
+width: 280px;
+background: white;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: center;
+padding-bottom: 20px;
+}
+.card a{
+    text-decoration: none;
+    color: #f8f4eb;
+}
+.card a:hover{
+    color: rgb(24, 170, 146);
+}
+.card h3{
+margin: 15px 0;
+}
+.card p{
+color: #0d3b66;
+font-weight: bold;
+margin-bottom: 15px;
+}
+.card button{
+padding: 10px 20px;
+border: none;
+background: #011d38;
+color: white;
+border-radius: 8px;
+cursor: pointer;
+}
+footer{
+background: #0d3b66;
+color: rgb(0, 0, 0);
+text-align: center;
+padding: 20px;
+}

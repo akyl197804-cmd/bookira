@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>📒 Notes</h2>
+
+    <div class="folder active">📁 Все заметки</div>
+    <div class="folder">📁 Учёба</div>
+    <div class="folder">📁 Работа</div>
+    <div class="folder">📁 Личное</div>
+</div>
+
+<div class="main">
+    <div class="header">
+        <input type="text" placeholder="🔍 Поиск заметок...">
+    </div>
+
+    <div class="notes" id="notes">
+    </div>
+</div>
+
+<button class="add-btn" onclick="addNote()">+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
